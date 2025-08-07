@@ -1,0 +1,36 @@
+{
+  "name": "fig2psd",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc src/fig2psd/index.ts src/fig2psd/cli.ts --outDir dist --target es2022 --module esnext --moduleResolution node --skipLibCheck",
+    "build:web": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "convert": "node dist/cli.js",
+    "test": "npm run build && node dist/cli.js examples/sample.fig examples/output.psd"
+  },
+  "dependencies": {
+    "ag-psd": "^28.2.2",
+    "figma-api": "^2.0.2-beta",
+    "figma-js": "^1.16.1-0",
+    "jimp": "^1.6.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.30.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.35.1",
+    "vite": "^7.0.4"
+  }
+}
